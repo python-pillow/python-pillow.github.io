@@ -219,18 +219,6 @@ img {
     color: var(--paper);
 }
 
-.btn-ink {
-    background-color: transparent;
-    border-color: var(--ink);
-    color: var(--ink);
-}
-
-.btn-ink:hover {
-    background-color: var(--ink);
-    border-color: var(--ink);
-    color: var(--paper);
-}
-
 /* ------------------------------------------------------------------ Hero */
 
 .hero {
@@ -648,23 +636,6 @@ section {
     .case-grid {
         grid-template-columns: 1fr;
     }
-}
-
-/* ----------------------------------------------------------- Enterprise */
-
-.enterprise {
-    text-align: center;
-}
-
-.enterprise img.sonar {
-    max-width: 220px;
-    margin: 1.5rem auto;
-}
-
-.enterprise p {
-    color: var(--ink-soft);
-    max-width: 60ch;
-    margin-inline: auto;
 }
 
 /* --------------------------------------------------------------- Footer */
